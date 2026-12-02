@@ -142,11 +142,13 @@ a { color: var(--ink); text-underline-offset: 0.22em; }
 .social-links a {
   display: inline-flex;
   align-items: center;
-  gap: 0.3rem;
-  min-height: 1.75rem;
-  font: 0.8rem var(--mono);
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.25rem;
 }
-.social-links img { flex: 0 0 auto; }
+.social-links a:hover { background: #ffffff12; }
+.social-links img, .social-links svg { display: block; flex: 0 0 auto; }
 
 .hero {
   overflow: hidden;
