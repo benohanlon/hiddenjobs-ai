@@ -586,7 +586,7 @@ a { color: var(--ink); text-underline-offset: 0.22em; }
 
 .workshop[data-render="geometry"] .box-label {
   width: max(100cqw, 151cqh);
-  background-image: url("./profile-kit-parcel.webp");
+  background-image: url("./profile-kit-parcel-painted.webp");
 }
 
 /* This render includes the cover, stamp and shelf props. */
