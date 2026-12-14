@@ -235,26 +235,13 @@ a { color: var(--ink); text-underline-offset: 0.22em; }
 
 .assembly-sketch {
   position: absolute;
-  top: clamp(1.6rem, 4vw, 3rem);
+  top: .6rem;
   right: 54%;
-  width: 5rem;
-  height: 4.9rem;
-  border-inline: 1px dashed #b8d1ff50;
-  transform: rotate(-9deg);
+  width: clamp(8rem, 10vw, 9rem);
+  height: auto;
+  color: #b9d8ff;
+  opacity: .75;
 }
-
-.assembly-sketch span {
-  position: absolute;
-  inset: auto 0;
-  height: 2.25rem;
-  border: 1px solid #b8d1ff90;
-  background: linear-gradient(90deg, #c8daff40 1px, transparent 1px) 0 0 / 0.64rem 100%, #2042a5;
-  transform: skewX(-27deg);
-}
-
-.assembly-sketch span:nth-child(1) { bottom: 0; }
-.assembly-sketch span:nth-child(2) { bottom: 1.25rem; }
-.assembly-sketch span:nth-child(3) { bottom: 2.5rem; }
 
 .hero-inner, .reader-path {
   display: grid;
