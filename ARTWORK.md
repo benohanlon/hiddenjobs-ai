@@ -1,5 +1,11 @@
 # Hidden Jobs painted artwork — December 2026
 
+## Current profile kit
+
+The [profile kit](https://hiddenjobs.ai/profile-md/) uses the [boxed book on a wooden desk](assets/profile-kit-parcel-desk.webp). The book links to the worked example. The blueprint illustrates assembly. [Sovereign Harness](https://sovereignharness.io/#profile-md) uses the same desk scene. Hidden Jobs retains [its own share image](assets/profile-md-share.jpg).
+
+## Earlier workshop treatment · 11 December
+
 The profile.md hero retains its blue blueprint layout, digital typography, pixel edges and existing worked-example link. Only the boxed-book scene changes to the painted family used by Sovereign Harness.
 
 Active asset: `assets/profile-kit-parcel-painted.webp` (1536 × 1024, 3:2). Original `profile-kit-parcel.webp` is retained. CSS uses the same sizing, crop and interaction rules.
